@@ -1,18 +1,11 @@
-# KOMORÉA WORLD — starter web
+# KOMORÉA WORLD 2.0
 
-Première base web responsive inspirée des trois extraits fournis (GoKomor) et renommée KOMORÉA WORLD.
+Base responsive de la page d’accueil.
 
-## Contenu
-- `index.html` : structure de la page
-- `styles.css` : design hybride premium + tropical, mobile-first
-- `app.js` : navigation, sélection des îles et carte interactive
-- `manifest.json` et `sw.js` : base PWA
+- `index.html` : structure et contenu
+- `styles.css` : design responsive
+- `app.js` : interactions des fiches de présentation des îles
+- `manifest.json` : base PWA
+- `sw.js` : cache de base
 
-## Lancer localement
-Ouvrir `index.html` dans un navigateur. Pour tester la carte et le service worker, utiliser un serveur local statique.
-
-## Déploiement Vercel
-Importer le dossier du projet. Aucun build command n'est nécessaire pour cette version statique. Définir le dossier de sortie sur `.` si Vercel demande un Output Directory.
-
-## À savoir
-Cette version est une première maquette fonctionnelle côté interface. Les comptes, réservations, paiements, contenus vérifiés, back-office et traduction complète nécessitent des étapes de développement et des services dédiés. Les images et la carte utilisent des services tiers en ligne.
+**À savoir :** les fiches des îles sont des présentations initiales, pas encore des guides complets. Les photos sont des visuels d’ambiance provisoires et ne sont pas authentifiées comme des photos des lieux cités. Les guides détaillés, données vérifiées, cartes, comptes, réservations, paiements, traductions et espace administrateur restent à développer. Les images et polices distantes nécessitent Internet.
